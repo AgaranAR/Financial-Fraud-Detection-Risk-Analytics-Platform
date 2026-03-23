@@ -255,12 +255,6 @@ The `class_weight="balanced"` setting automatically scales loss weights inversel
 
 ---
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
 <div align="center">
 
 Built with Python · scikit-learn · Streamlit · Plotly
